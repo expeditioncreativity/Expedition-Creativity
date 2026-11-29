@@ -20,6 +20,10 @@
     {
       "title": "Change your preference",
       "body": "<p>Use the permanent Cookie preferences button to reject all, choose individual categories or accept all. Withdrawing permission stops the player, removes analytics cookies accessible on our own domain and reloads the page to stop previously loaded tracking code.</p><p>We cannot remove existing cookies or storage belonging to other domains, such as youtube.com, from our website. You can remove those using your browser settings.</p><p>Questions? <a href=\"mailto:hello@expeditioncreativity.com\">Get in touch</a>.</p>"
+    },
+    {
+      "title": "Data protection and contact",
+      "body": "<p>Expedition Creativity processes only the information needed to operate this website and, only with your consent, to measure website use with Google Analytics.</p><p>We do not load analytics, marketing cookies or YouTube scripts before you give permission. Your privacy choice is stored locally in your browser. You can reopen and change it at any time via the Cookie preferences button.</p><p>For privacy or data-processing questions, contact <a href=\"mailto:hello@expeditioncreativity.com\">hello@expeditioncreativity.com</a>.</p>"
     }
   ],
   "source": "Adapted to the consent behaviour of the new site; based on cookie-policy.html"

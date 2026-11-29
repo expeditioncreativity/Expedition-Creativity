@@ -77,6 +77,12 @@ collections:
   - label: Hoesafbeelding
     name: image
     widget: image
+  - label: Beelden afkomstig van Pexels
+    name: pexels_images
+    widget: boolean
+    default: false
+    required: false
+    hint: Vink aan wanneer de hoesafbeelding of galerijbeelden van Pexels komen.
   - label: Inleiding
     name: intro
     widget: markdown
@@ -345,6 +351,12 @@ collections:
     widget: image
     required: false
     hint: Beheer deze miniatuur alleen wanneer de Nederlandse versie geen afbeelding bevat.
+  - label: Images sourced from Pexels
+    name: pexels_images
+    widget: boolean
+    default: false
+    required: false
+    hint: Enable this when the cover or gallery images come from Pexels.
   - label: Inleiding
     name: intro
     widget: markdown
