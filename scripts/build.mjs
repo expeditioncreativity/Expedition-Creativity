@@ -135,3 +135,5 @@ console.log(`Built ${built.length} bilingual pages; ${legacyMap.length} existing
 await writeFile(join(out,'assets/full-search.json'),JSON.stringify(fullSearch));
 
 // Production rebuild trigger: ensure the latest CMS gallery data is rendered.
+
+// Production rebuild trigger: 2026-12-02.
