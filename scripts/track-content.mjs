@@ -42,7 +42,7 @@ export function missingTranslationSections(nl,en){
   // Keep the optional prose field separate from the optional image gallery.
   const populated=key==='performance'?hasContent(original?.body||original)||original?.contact_cta||original?.availability&&original.availability!=='unspecified':hasContent(original);
   const target=en[key];
-  const translated=key==='performance'?hasContent(target?.body)||target?.contact_cta||target.availability&&target.availability!=='unspecified':hasContent(target);
+  const translated=key==='performance'?hasContent(target?.body)||target?.contact_cta||target?.availability&&target.availability!=='unspecified':hasContent(target);
   return populated&&!translated;
  });
  if((hasContent(nl.intro)||nl.sections?.some(s=>hasContent(s.body))||['story','journey','orchestration'].some(k=>hasContent(nl[k])))&&en.translation_status!=='complete'&&en.translation_status!=='legacy_source')missing.push('translation_review');
